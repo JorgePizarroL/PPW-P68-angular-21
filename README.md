@@ -1,59 +1,90 @@
-# PpwAngular21
+# PPW Angular 21
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.9.
+## Descripción
+Este proyecto corresponde a la práctica inicial del módulo de Angular en la materia **Programación y Plataformas Web**.
 
-## Development server
+Se trata de una aplicación base construida con **Angular 21**, configurada para ser utilizada de forma incremental en los siguientes módulos del curso.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
+## Objetivo
+Crear un proyecto base funcional con Angular que sirva como punto de partida para el desarrollo de una aplicación web estructurada y escalable.
+
+---
+
+## Tecnologías utilizadas
+- Angular 21
+- TypeScript
+- SCSS
+- Node.js
+- pnpm
+
+---
+
+## Entrar al proyecto
+
+cd ppw-angular-21
+
+---
+
+## Instalar dependencias
+
+pnpm install
+
+---
+
+## Ejecutar el servidor
+
+pnpm start
+
+---
+
+## Abrir en el navegador
+
+http://localhost:4200
+
+---
+
+## Estructura del proyecto
+
+```
+src/
+  app/
+    app.config.ts
+    app.routes.ts
+    app.ts
+    features/
+      home/
+        pages/
+          home-page.ts
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Características implementadas
 
-## Code scaffolding
+- ✔️ Proyecto Angular creado con CLI  
+- ✔️ Routing configurado  
+- ✔️ Componente HomePage como vista principal  
+- ✔️ Redirección de rutas no válidas  
+- ✔️ Uso de Standalone Components (sin AppModule)  
+- ✔️ Estilos globales base configurados  
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## Validaciones
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- La aplicación corre sin errores  
+- La ruta `/` muestra el contenido de HomePage  
+- Las rutas inexistentes redirigen al inicio  
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+## 📸 Evidencias
 
-To build the project run:
+Las capturas de pantalla se encuentran en: evidencias/assets/
 
-```bash
-ng build
-```
+Incluyen:
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- 01-ng-version.png  
+- 01-ng-new.png  
+- 01-app-inicio.png  
+- 01-home-page.png  
